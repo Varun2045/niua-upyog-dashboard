@@ -14,9 +14,7 @@
 
 <div align="center">
 
-### 👉 **[Click Here to Explore the Live Interactive Dashboard](https://YOUR_LIVE_DEMO_URL_HERE.vercel.app)**
-
-*(Once you deploy your dashboard to Vercel, Netlify, or custom hosting, replace the URL above with your actual live link!)*
+https://niua-upyog-dashboard.vercel.app/
 
 </div>
 
